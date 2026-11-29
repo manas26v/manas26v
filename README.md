@@ -34,8 +34,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=manas26v&theme=radical&hide_border=true&background=00000000&dates=0ea5e9&sideLabels=0ea5e9" />
-    <img src="https://streak-stats.demolab.com?user=manas26v&theme=default&hide_border=true&background=00000000&dates=0ea5e9&sideLabels=0ea5e9" alt="GitHub streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=manas26v&hide_current_streak=true&hide_longest_streak=true&theme=radical&hide_border=true&background=00000000&dates=0ea5e9&sideLabels=0ea5e9" />
+    <img src="https://streak-stats.demolab.com?user=manas26v&hide_current_streak=true&hide_longest_streak=true&theme=default&hide_border=true&background=00000000&dates=0ea5e9&sideLabels=0ea5e9" alt="GitHub contributions" />
   </picture>
 </p>
 <div align="center">manas</div>
